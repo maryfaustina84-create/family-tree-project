@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proposal for Mr and Mrs Richard Onurah Family Tree — Ejike Family</title>
+  <style>
+    :root {
+      --ink: #241c16;
+      --muted: #5c5148;
+      --soft: #7a6d62;
+      --line: #e3d8cb;
+      --gold: #8d6840;
+      --paper: #fbf8f4;
+      --rec: #f3eee6;
+      --head: #3a2a22;
+      --row: #f7f3ed;
+    }
+
+    * { box-sizing: border-box; }
+
+    @page {
+      size: A4;
+      margin: 16mm 16mm 18mm;
+      @bottom-left {
+        content: "Ejike Family  ·  Mr and Mrs Richard Onurah Family Tree";
+        font-family: "Segoe UI", Calibri, sans-serif;
+        font-size: 8.5pt;
+        color: #7a6d62;
+      }
+      @bottom-right {
+        content: counter(page);
+        font-family: "Segoe UI", Calibri, sans-serif;
+        font-size: 8.5pt;
+        color: #7a6d62;
+      }
+    }
+
+    @page :first {
+      @bottom-left { content: none; }
+      @bottom-right { content: none; }
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #e7e1d8;
+      color: var(--ink);
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 11.5pt;
+      line-height: 1.36;
+    }
+
+    .sheet {
+      width: 210mm;
+      margin: 12mm auto;
+      background: var(--paper);
+      padding: 16mm 16mm 18mm;
+      box-shadow: 0 8px 30px rgba(40, 28, 16, 0.12);
+    }
+
+    header.mast {
+      border-top: 3px solid var(--gold);
+      padding-top: 6mm;
+      margin-bottom: 5mm;
+    }
+
+    .kicker {
+      margin: 0 0 2mm;
+      font-size: 9.5pt;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 650;
+    }
+
+    h1 {
+      margin: 0 0 4mm;
+      font-family: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+      font-size: 26pt;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.12;
+      color: var(--head);
+    }
+
+    .meta {
+      display: grid;
+      grid-template-columns: 36mm 1fr;
+      gap: 1.4mm 4mm;
+      margin: 0;
+      padding-top: 3.5mm;
+      border-top: 1px solid var(--line);
+      font-size: 11.5pt;
+    }
+
+    .meta dt { margin: 0; color: var(--soft); font-weight: 650; }
+    .meta dd { margin: 0; }
+
+    .dates {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3mm;
+      margin: 5mm 0 1mm;
+    }
+
+    .dates div {
+      background: var(--head);
+      color: #f8f3ec;
+      border-radius: 2mm;
+      padding: 3mm 4mm 2.6mm;
+    }
+
+    .dates span {
+      display: block;
+      font-size: 8.5pt;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #e4c9a4;
+      font-weight: 650;
+    }
+
+    .dates strong {
+      display: block;
+      margin-top: 0.6mm;
+      font-size: 13pt;
+      font-weight: 650;
+    }
+
+    h2.page {
+      break-before: page;
+      page-break-before: always;
+    }
+
+    h2 {
+      margin: 2.2mm 0 1mm;
+      font-family: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+      font-size: 15pt;
+      font-weight: 600;
+      color: var(--head);
+      line-height: 1.2;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+
+    h3 {
+      margin: 3.5mm 0 1.4mm;
+      font-size: 12.5pt;
+      color: var(--head);
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+
+    p { margin: 0 0 1.8mm; }
+
+    ul, ol { margin: 0 0 2.5mm; padding-left: 5.5mm; }
+    li { margin: 0 0 0.6mm; }
+    li:last-child { margin-bottom: 0; }
+
+    ol.details {
+      margin: 0 0 2mm;
+      padding-left: 5.5mm;
+      columns: 2;
+      column-gap: 7mm;
+      font-size: 10pt;
+    }
+
+    ol.details li {
+      break-inside: avoid;
+      page-break-inside: avoid;
+      margin: 0 0 1.6mm;
+      padding-left: 0.6mm;
+    }
+
+    .option {
+      margin: 2.5mm 0;
+      padding: 3mm 3.6mm 2.6mm;
+      border: 1px solid var(--line);
+      border-radius: 2mm;
+      background: #fff;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .option.recommended {
+      border-color: #ddcfb8;
+      background: #fcfaf6;
+    }
+
+    .option p:last-child { margin-bottom: 0; }
+
+    .tag {
+      display: inline-block;
+      margin: 0 0 1.4mm;
+      padding: 0.5mm 2.2mm 0.7mm;
+      border-radius: 99px;
+      background: var(--head);
+      color: #f8f3ec;
+      font-size: 8pt;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-weight: 650;
+    }
+
+    .pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3mm;
+      margin: 0 0 2mm;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .pair section {
+      padding: 2.4mm 3mm 2mm;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 2mm;
+    }
+
+    .pair h3 { margin: 0 0 1.5mm; font-size: 12pt; }
+    .pair ul { margin: 0; }
+    .label-adv { color: #3e5c45; }
+    .label-dis { color: #7a4038; }
+
+    .recommend {
+      margin: 0 0 2mm;
+      padding: 2.4mm 3.6mm 2mm;
+      background: var(--rec);
+      border-left: 3px solid var(--gold);
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .recommend p:last-child { margin-bottom: 0; }
+
+    .steps {
+      margin: 0 0 2.5mm;
+      padding: 0;
+      list-style: none;
+    }
+
+    .steps li {
+      display: grid;
+      grid-template-columns: 8mm 1fr;
+      gap: 2mm;
+      margin: 0 0 1mm;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .num {
+      width: 6.5mm;
+      height: 6.5mm;
+      border-radius: 50%;
+      background: var(--head);
+      color: #f8f3ec;
+      font-size: 10pt;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 0.5mm;
+    }
+
+    .sign { margin-top: 1.2mm; break-inside: avoid; page-break-inside: avoid; }
+    .sign p { margin: 0 0 0.5mm; }
+    .sign .name {
+      margin-top: 0.6mm;
+      font-family: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+      font-size: 14pt;
+      color: var(--head);
+    }
+    .sign .date { color: var(--muted); font-size: 11pt; }
+
+    .cover {
+      min-height: 263mm;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      break-after: page;
+      page-break-after: always;
+    }
+
+    .cover-inner {
+      width: 100%;
+      text-align: center;
+      padding: 12mm 8mm;
+      border-top: 3px solid var(--gold);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .cover .kicker { margin-bottom: 6mm; }
+
+    .cover h1 {
+      margin: 0 auto 8mm;
+      max-width: 150mm;
+      font-size: 28pt;
+      line-height: 1.2;
+    }
+
+    .cover .meta {
+      display: inline-grid;
+      grid-template-columns: auto auto;
+      gap: 2.2mm 8mm;
+      margin: 0 auto;
+      padding-top: 0;
+      border-top: none;
+      text-align: left;
+      font-size: 12pt;
+    }
+
+    .cover .meta dt { font-weight: 650; }
+
+    @media print {
+      html, body { background: white; }
+      .sheet {
+        width: auto;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+        background: white;
+      }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet cover">
+    <div class="cover-inner">
+      <p class="kicker">Proposal</p>
+      <h1>Proposal for<br>Mr and Mrs Richard Onurah<br>Family Tree</h1>
+      <dl class="meta">
+        <dt>Prepared by</dt>
+        <dd>Ejike Family</dd>
+        <dt>Written by</dt>
+        <dd>Ejike Family</dd>
+        <dt>Written on</dt>
+        <dd>13th November 2026</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">Proposal</p>
+      <h1>Our family tree</h1>
+      <dl class="meta">
+        <dt>Prepared by</dt>
+        <dd>Ejike Family</dd>
+        <dt>For</dt>
+        <dd>Mr and Mrs Richard Onurah</dd>
+        <dt>Written on</dt>
+        <dd>13th November 2026</dd>
+      </dl>
+      <div class="dates">
+        <div>
+          <span>Project starts</span>
+          <strong>20th November 2026</strong>
+        </div>
+        <div>
+          <span>Project ends</span>
+          <strong>8th December 2026</strong>
+        </div>
+      </div>
+    </header>
+
+    <h2>Purpose</h2>
+    <p>I propose that we build one family tree for the group, covering Grandma’s family on Mum’s side. It would show Grandma and Grandpa, their children, and the generations that follow.</p>
+    <p>The tree needs to stay up to date when a child is born, a name is corrected, or a photograph is added. This proposal asks the family to keep one shared tree, and to agree how new members will be added. Two options are set out below, with the advantages and disadvantages of each.</p>
+
+    <h2>What the tree will include</h2>
+    <ul>
+      <li>Each person placed under their parent.</li>
+      <li>Grandma’s own children, and spouses who married in.</li>
+      <li>Room to add further generations as the family grows.</li>
+    </ul>
+
+    <h2>Details for each person</h2>
+    <p>The following details will be recorded for every person on the tree.</p>
+    <ol class="details">
+      <li>Full name (surname, first name, and other names).</li>
+      <li>Photograph (passport or a clear personal picture).</li>
+      <li>Date of birth.</li>
+      <li>Date of death, or still present.</li>
+      <li>Marital status: single, married, divorced, widowed.</li>
+      <li>Occupation.</li>
+      <li>Residential address.</li>
+      <li>Phone number.</li>
+    </ol>
+    <p>Address and phone number are personal details, so the link will be kept within the family group.</p>
+
+    <h2>Two options</h2>
+
+    <div class="option recommended">
+      <span class="tag">Option A · Recommended</span>
+      <h3>An online family tree</h3>
+      <p>The tree will be a web page, hosted at no cost on Netlify. One link will be pinned in the group. When a new member is added, a photograph is supplied, or a name is corrected, the page will be updated once. Every member who opens the link will see the same tree.</p>
+    </div>
+
+    <div class="option">
+      <span class="tag">Option B</span>
+      <h3>A file shared in the group</h3>
+      <p>The tree will be a single file, sent in the group for each person to save on their phone. Once saved, the file opens without an internet connection. Each change requires a new file. Earlier files remain in the chat.</p>
+    </div>
+
+    <h2>Option A — online tree</h2>
+    <div class="pair">
+      <section>
+        <h3 class="label-adv">Advantages</h3>
+        <ul>
+          <li>One link. Every member sees the same tree.</li>
+          <li>The link remains the same when a person is added.</li>
+          <li>A new member is added once, for the whole group.</li>
+          <li>Photographs are kept in one place.</li>
+          <li>There is no cost to the family.</li>
+        </ul>
+      </section>
+      <section>
+        <h3 class="label-dis">Disadvantages</h3>
+        <ul>
+          <li>An internet connection is needed for the latest tree.</li>
+          <li>Each update must be published. I will do this.</li>
+          <li>Anyone with the link can open the page.</li>
+          <li>The first visit needs a data connection.</li>
+        </ul>
+      </section>
+    </div>
+
+    <h2>Option B — a file in the group</h2>
+    <div class="pair">
+      <section>
+        <h3 class="label-adv">Advantages</h3>
+        <ul>
+          <li>Once saved, it opens without internet.</li>
+          <li>No website is required.</li>
+          <li>The first copy can be sent in the group.</li>
+        </ul>
+      </section>
+      <section>
+        <h3 class="label-dis">Disadvantages</h3>
+        <ul>
+          <li>Difficult to track. Each update is a new file.</li>
+          <li>Older files remain in the chat.</li>
+          <li>Members may hold different copies.</li>
+          <li>A new photograph stays on one phone.</li>
+        </ul>
+      </section>
+    </div>
+
+    <h2>Recommendation</h2>
+    <div class="recommend">
+      <p>I recommend Option A: one online tree. I will update it when there is a new member, a photograph, or a correction. I ask for one other person who can do so when I am not available.</p>
+      <p>The online link will be the record the family maintains. A separate file is difficult to track, because each update leaves another copy in the chat. A dated file can still be sent on request.</p>
+    </div>
+
+    <h2 class="page">Project schedule</h2>
+    <ul>
+      <li><strong>20th November 2026:</strong> Work begins. I will prepare the tree and collect the details above for each person, together with the name of their parent.</li>
+      <li><strong>8th December 2026:</strong> The tree is complete. I will send the link in the group to be pinned.</li>
+    </ul>
+
+    <h2>What I ask of the group</h2>
+    <ul>
+      <li>Agreement to keep one online tree as the shared record.</li>
+      <li>The details listed for each person.</li>
+      <li>One additional person to assist with updates.</li>
+    </ul>
+
+    <h2>How a new member is added after 8th December</h2>
+    <ol class="steps">
+      <li><span class="num">1</span><span>Send the details listed for that person, and the name of their parent.</span></li>
+      <li><span class="num">2</span><span>I will add them to the tree.</span></li>
+      <li><span class="num">3</span><span>I will post a short note in the group: “The tree has been updated.” The new member will appear on the same link.</span></li>
+    </ol>
+
+    <div class="sign">
+      <p>With thanks,</p>
+      <p class="name">Ejike Family</p>
+      <p class="date">13th November 2026</p>
+    </div>
+  </article>
+</body>
+</html>
